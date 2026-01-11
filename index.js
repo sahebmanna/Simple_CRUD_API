@@ -5,7 +5,12 @@ const express = require("express")
 const mongoose = require("mongoose")
 const Product = require("./models/product.model.js");
 const app = express();
-
+//demo data
+// const products = [
+//     { id: 1, name: "product1", quantity: 10, price: 100 },
+//     { id: 2, name: "product2", quantity: 20, price: 200 },
+//     { id: 3, name: "product3", quantity: 30, price: 300 },
+// ];
 
 //middleware
 // not allow to pass json through our nodejs server bydefault  so add middleware to allow json data
